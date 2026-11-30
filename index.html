@@ -1,0 +1,162 @@
+<!doctype html>
+<!--
+  Binder's one public page (PRD §11, §13): Terms, Privacy, Support. Published with GitHub Pages.
+  The PRD asks for a lawyer or a
+  reputable legal service to review the Terms and Privacy Policy before launch.
+  The app links to #terms, #privacy and #support (binder/src/lib/links.ts).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binder: Terms, Privacy and Support</title>
+<meta name="description" content="Binder's Terms of Service, Privacy Policy and support contact.">
+<style>
+  /* Colors from binder/src/tokens.js (DESIGN.md §1.1) */
+  :root { --bg: #FCFAE9; --surface: #F4EFD9; --ink: #241F16; --muted: #71684F; --accent: #D6451F; --line: rgba(36,31,22,0.11); }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 24px 96px; }
+  .mark { width: 52px; height: 52px; border-radius: 14px; background: var(--ink); color: var(--bg); display: grid; place-items: center; font-weight: 600; font-size: 22px; line-height: 1; margin-bottom: 24px; }
+  h1 { font-size: 34px; line-height: 1.12; letter-spacing: -0.02em; font-weight: 700; margin: 0 0 8px; }
+  .lede { color: var(--muted); margin: 0 0 24px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 48px; }
+  nav a { padding: 8px 16px; border-radius: 999px; background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; }
+  nav a:focus-visible, a:focus-visible { outline: 3px solid rgba(214,69,31,0.35); outline-offset: 2px; }
+  section { padding-top: 32px; border-top: 1px solid var(--line); margin-top: 48px; scroll-margin-top: 16px; }
+  h2 { font-size: 26px; letter-spacing: -0.02em; font-weight: 700; margin: 0 0 4px; }
+  .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  h3 { font-size: 17px; font-weight: 600; margin: 28px 0 6px; }
+  p, ul { margin: 0 0 12px; } ul { padding-left: 22px; } li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .callout { background: var(--surface); border-radius: 16px; padding: 16px 18px; margin: 16px 0; }
+  .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 64px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">B</div>
+  <h1>Binder</h1>
+  <p class="lede">Trade a book, meet a neighbor. One book for one book, met in person. No money, no shipping.</p>
+  <nav aria-label="On this page">
+    <a href="#terms">Terms of Service</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#support">Support</a>
+  </nav>
+
+  <section id="terms" aria-labelledby="terms-h">
+    <h2 id="terms-h">Terms of Service</h2>
+    <p class="updated">Last updated November 30, 2026</p>
+    <p>These terms are an agreement between you and Takuto Domeki ("we", "us"), who runs Binder. By creating an account you agree to them. If you don't agree, please don't use Binder.</p>
+
+    <h3>Who can use Binder</h3>
+    <ul>
+      <li>You must be at least 18 years old.</li>
+      <li>Binder is for people in the United States with a US phone number.</li>
+      <li>One account per person. Keep your phone secure: anyone who can receive your sign-in codes can use your account.</li>
+    </ul>
+
+    <h3>How trading works</h3>
+    <ul>
+      <li>Each trade is one book for one book, handed over in person. Binder never involves money or shipping, and you may not use it to buy or sell anything.</li>
+      <li>Only list books you own and are willing to give away. When both people mark a swap complete, each book belongs to its new owner.</li>
+      <li>You can send up to 5 offers a day. Either person can cancel a trade until someone marks it complete.</li>
+    </ul>
+
+    <h3>Meeting in person</h3>
+    <div class="callout">
+      <p class="eyebrow">Your safety</p>
+      <p style="margin:0">Always meet in a public place, ideally in daytime, and tell someone where you're going. Trust your instincts: if anything feels wrong, leave, and report the person in the app.</p>
+    </div>
+    <p>We don't check who people are, and we aren't present at meetups. You choose whether to meet someone, and you meet at your own risk. We aren't responsible for anyone's conduct, for the condition of any book, or for anything that happens at a meetup.</p>
+
+    <h3>What's not allowed</h3>
+    <p>We have no tolerance for objectionable content or abusive people. You may not:</p>
+    <ul>
+      <li>Post anything sexual, hateful, violent, threatening, or illegal, in your photo, username, book notes or messages.</li>
+      <li>Harass, threaten, stalk, scam or spam anyone, or pressure anyone to meet.</li>
+      <li>Pretend to be someone else, or list books you don't have.</li>
+      <li>Use Binder for anything other than trading books, or try to get around its limits or security.</li>
+    </ul>
+
+    <h3>Reports, blocking and enforcement</h3>
+    <ul>
+      <li>You can report or block anyone from their book, offer or chat. Blocked people aren't told.</li>
+      <li>We review every report within 24 hours.</li>
+      <li>We may remove content, and pause or close any account that breaks these terms or puts others at risk, with or without notice. An account reported by several different people is paused automatically while we review it.</li>
+    </ul>
+
+    <h3>Your content</h3>
+    <p>You own what you post. You give us permission to store it and show it to other Binder users so the app can work. This permission ends when you delete the content or your account, except for reports and safety records we keep (see the Privacy Policy).</p>
+
+    <h3>Deleting your account</h3>
+    <p>You can delete your account at any time in Settings. We can also close accounts as described above.</p>
+
+    <h3>No warranty</h3>
+    <p>Binder is provided "as is", without warranties of any kind. We don't promise it will always be available, error-free, or that you'll find a trade.</p>
+
+    <h3>Limit of liability</h3>
+    <p>To the fullest extent the law allows, Takuto Domeki isn't liable for any indirect, incidental or consequential damages, or for anything arising from meeting or trading with other users. Binder is free, and our total liability to you for any claim is limited to $50.</p>
+
+    <h3>Changes</h3>
+    <p>We may update these terms. If a change is significant, we'll tell you in the app before it applies. Using Binder after that means you accept the new terms.</p>
+
+    <h3>Law</h3>
+    <p>These terms are governed by the laws of the State of New York, without regard to its conflict-of-law rules.</p>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-h">
+    <h2 id="privacy-h">Privacy Policy</h2>
+    <p class="updated">Last updated November 30, 2026</p>
+    <p>Binder collects only what it needs to help neighbors trade books. We don't sell your information, and we don't use it for advertising.</p>
+
+    <h3>What we collect</h3>
+    <ul>
+      <li><strong>Phone number</strong>, to sign you in with a texted code. It is never shown to other users.</li>
+      <li><strong>Profile:</strong> your username, zip code and, if you add one, a photo. Other users see your username, photo and books. Your zip decides whose books you see.</li>
+      <li><strong>Books:</strong> the books you scan and the notes you write about them.</li>
+      <li><strong>Trades:</strong> your offers, trades and chat messages. Messages are seen only by the two people in the trade.</li>
+      <li><strong>Reports and blocks</strong> you make, and any reports about you.</li>
+      <li><strong>Device details:</strong> a push notification address for your phone, and your time zone (so the daily offer limit resets at your midnight).</li>
+      <li><strong>Usage:</strong> a record of key actions (signing up, adding a book, swiping, offers, trades, swaps, reports, deleting an account) with your zip, so we can see whether Binder is working. It never includes your phone number or message text, and it stays in our own database.</li>
+    </ul>
+
+    <h3>Services that help run Binder</h3>
+    <p>These companies process data on our behalf, only to provide their part of the service:</p>
+    <ul>
+      <li><strong>Supabase</strong> stores Binder's data and photos.</li>
+      <li><strong>Twilio</strong> texts your sign-in codes, so it receives your phone number.</li>
+      <li><strong>Expo</strong> (with Apple) delivers push notifications. Notifications never contain message text.</li>
+      <li><strong>Resend</strong> delivers report emails to our support team.</li>
+      <li><strong>Open Library</strong> looks up a book's title, author and cover from the barcode you scan. Only the book's ISBN is sent.</li>
+    </ul>
+    <p>We may also share information if the law requires it, or to protect someone's safety.</p>
+
+    <h3>Deleting your data</h3>
+    <ul>
+      <li>Settings › Delete account removes your profile, photo, books, offers and chats right away, and frees your phone number. Anyone you were trading with is told the trade was cancelled.</li>
+      <li>We keep reports, and the phone numbers of banned accounts, for safety. Usage records stay only as anonymous counts that are no longer linked to you.</li>
+      <li>Data may remain in backups for a short time before it is overwritten.</li>
+    </ul>
+
+    <h3>Children</h3>
+    <p>Binder isn't for anyone under 18. If we learn an account belongs to someone younger, we'll delete it.</p>
+
+    <h3>Questions or requests</h3>
+    <p>Email <a href="mailto:binder.support@normcorepartners.net">binder.support@normcorepartners.net</a> to ask what we hold about you, or to have it corrected or deleted.</p>
+  </section>
+
+  <section id="support" aria-labelledby="support-h">
+    <h2 id="support-h">Support</h2>
+    <p>Questions, problems or feedback: <a href="mailto:binder.support@normcorepartners.net">binder.support@normcorepartners.net</a>.</p>
+    <p>To report someone, use Report on their book, offer or chat in the app. We review every report within 24 hours.</p>
+    <p>If you are in danger, call 911.</p>
+  </section>
+
+  <footer>Binder is run by Takuto Domeki.</footer>
+</main>
+</body>
+</html>
